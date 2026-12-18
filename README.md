@@ -4,10 +4,6 @@ I'm a software engineer in Dhaka, Bangladesh, and I build backend services in C#
 
 I'm looking for backend roles, in Bangladesh or remote with teams in Australia, Europe or the US.
 
-## What I'm building
-
-**[ledger-core](https://github.com/SazzadfahimSW/ledger-core)** is a double-entry ledger service in ASP.NET Core and PostgreSQL with an Angular console. The rules that keep the money correct live in the database, concurrency is tested against a real Postgres with Testcontainers, and a reconciliation endpoint checks every stored balance against the journal. It's live at https://ledger-core-3b66.onrender.com.
-
 ## What I work with
 
 - **Backend:** C#, ASP.NET Core, Entity Framework Core, PostgreSQL, SQL Server
